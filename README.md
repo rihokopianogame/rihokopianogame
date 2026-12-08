@@ -5,6 +5,7 @@ A piano RPG kingdom ruled by cats — learn piano, battle with chords, and explo
 💬 **Discord:** https://discord.gg/HPGzdrH8Uw
 📸 **Instagram:** https://www.instagram.com/rihokopianogame
 𝕏 **X:** https://x.com/rihokopianogame
+🌐 Official website (Weebly): http://rihokoshimomura.weebly.com/
 
 💜 **Support the kingdom:**
 ☕ Ko-fi: https://ko-fi.com/rihokopianogame
